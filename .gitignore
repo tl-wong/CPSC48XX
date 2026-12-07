@@ -1,0 +1,6 @@
+demo_data.db
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+.venv/
