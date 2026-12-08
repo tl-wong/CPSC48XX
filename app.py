@@ -144,11 +144,10 @@ def toggle_pause(current_paused: bool):
     return new_state, gr.update(value=label)
 
 
-#with gr.Blocks(title="Live Self-Correcting AQI Prediction Demo") as demo:
-with gr.Blocks(title="CPSC 48xx Demo") as demo:
+with gr.Blocks(title="Live Self-Correcting AQI Prediction Demo") as demo:
     gr.Markdown(
         """
-        # Live Self-Correcting Air Quality Prediction Demo
+        # CPSC 48xx DEMO
         Combines **Open-Meteo Weather API**, **Open-Meteo Air Quality API**, and a **Public Historical Dataset** in **SQLite**.
         Watch how **Predicted PM2.5** compares to **Actual PM2.5** and how **Rolling MAE** adapts online via `partial_fit`.
         """
