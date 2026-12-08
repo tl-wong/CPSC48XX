@@ -3,7 +3,8 @@ title: Live Air Quality Demo
 emoji: 🌬️
 colorFrom: blue
 colorTo: green
-sdk: static
+sdk: gradio
+app_file: app.py
 pinned: false
 license: mit
 ---
