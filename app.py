@@ -144,7 +144,8 @@ def toggle_pause(current_paused: bool):
     return new_state, gr.update(value=label)
 
 
-with gr.Blocks(title="Live Self-Correcting AQI Prediction Demo") as demo:
+#with gr.Blocks(title="Live Self-Correcting AQI Prediction Demo") as demo:
+with gr.Blocks(title="CPSC 48xx Demo") as demo:
     gr.Markdown(
         """
         # Live Self-Correcting Air Quality Prediction Demo
